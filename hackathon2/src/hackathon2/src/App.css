@@ -1,0 +1,18 @@
+@import "tailwindcss";
+.task{
+    border-top:3px solid #f264d1;
+    background-color: #dab8b8;
+    width: 360px;
+    height: 60px;
+    color: rgb(246, 243, 243);
+    font-size: 22px;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+.text-note{
+    color: rgb(255, 255, 255);
+    margin-left: 10px;
+}
